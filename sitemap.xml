@@ -2,14 +2,21 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     
     <url>
-        <loc>https://appworks-tips.com/2025/12/19/295_crud_itemid_in_dev_console_with_js_api/</loc>
+        <loc>https://appworks-tips.com/2026/12/04/340_configure_signed_user_action/</loc>
+        
+        <lastmod>2026-12-02T20:10:00.474Z</lastmod>
+        
+    </url>
+    
+    <url>
+        <loc>https://appworks-tips.com/2025/12/12/294_trace_messages_to_entityruntime/</loc>
         
         <lastmod>2026-11-26T08:14:15.074Z</lastmod>
         
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2025/12/12/294_trace_messages_to_entityruntime/</loc>
+        <loc>https://appworks-tips.com/2025/12/19/295_crud_itemid_in_dev_console_with_js_api/</loc>
         
         <lastmod>2026-11-26T08:14:15.074Z</lastmod>
         
@@ -51,14 +58,14 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2025/10/31/289_automate_creation_org_and_service_containers/</loc>
+        <loc>https://appworks-tips.com/2025/10/24/288a_update_on_25_4/</loc>
         
         <lastmod>2026-11-26T08:14:15.070Z</lastmod>
         
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2025/10/24/288a_update_on_25_4/</loc>
+        <loc>https://appworks-tips.com/2025/10/31/289_automate_creation_org_and_service_containers/</loc>
         
         <lastmod>2026-11-26T08:14:15.070Z</lastmod>
         
@@ -72,13 +79,6 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2025/10/17/288_get_userdn_for_person_user_entity/</loc>
-        
-        <lastmod>2026-11-26T08:14:15.069Z</lastmod>
-        
-    </url>
-    
-    <url>
         <loc>https://appworks-tips.com/2025/10/10/287_the_power_of_a_godmode_tab/</loc>
         
         <lastmod>2026-11-26T08:14:15.069Z</lastmod>
@@ -86,14 +86,21 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2025/09/26/285_receive_email_by_service_call/</loc>
+        <loc>https://appworks-tips.com/2025/10/17/288_get_userdn_for_person_user_entity/</loc>
+        
+        <lastmod>2026-11-26T08:14:15.069Z</lastmod>
+        
+    </url>
+    
+    <url>
+        <loc>https://appworks-tips.com/2025/10/03/286_conditional_activities_in_lifecycle/</loc>
         
         <lastmod>2026-11-26T08:14:15.068Z</lastmod>
         
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2025/10/03/286_conditional_activities_in_lifecycle/</loc>
+        <loc>https://appworks-tips.com/2025/09/26/285_receive_email_by_service_call/</loc>
         
         <lastmod>2026-11-26T08:14:15.068Z</lastmod>
         
@@ -114,13 +121,6 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2025/09/12/283_split_admin_roles/</loc>
-        
-        <lastmod>2026-11-26T08:14:15.067Z</lastmod>
-        
-    </url>
-    
-    <url>
         <loc>https://appworks-tips.com/2025/09/19/284_receive_email_with_the_magic_trick/</loc>
         
         <lastmod>2026-11-26T08:14:15.067Z</lastmod>
@@ -128,7 +128,14 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2025/08/08/278a_update_on_25_3/</loc>
+        <loc>https://appworks-tips.com/2025/09/12/283_split_admin_roles/</loc>
+        
+        <lastmod>2026-11-26T08:14:15.067Z</lastmod>
+        
+    </url>
+    
+    <url>
+        <loc>https://appworks-tips.com/2025/08/22/280_play_with_business_calendars/</loc>
         
         <lastmod>2026-11-26T08:14:15.066Z</lastmod>
         
@@ -142,7 +149,7 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2025/08/22/280_play_with_business_calendars/</loc>
+        <loc>https://appworks-tips.com/2025/08/08/278a_update_on_25_3/</loc>
         
         <lastmod>2026-11-26T08:14:15.066Z</lastmod>
         
@@ -205,13 +212,6 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2025/05/23/268_call_xecm_api_with_current_user_session/</loc>
-        
-        <lastmod>2026-11-26T08:14:15.061Z</lastmod>
-        
-    </url>
-    
-    <url>
         <loc>https://appworks-tips.com/2025/06/06/270_evaluate_xpath_in_prd/</loc>
         
         <lastmod>2026-11-26T08:14:15.061Z</lastmod>
@@ -220,6 +220,13 @@
     
     <url>
         <loc>https://appworks-tips.com/2025/05/30/269_run_schedule_under_different_account/</loc>
+        
+        <lastmod>2026-11-26T08:14:15.061Z</lastmod>
+        
+    </url>
+    
+    <url>
+        <loc>https://appworks-tips.com/2025/05/23/268_call_xecm_api_with_current_user_session/</loc>
         
         <lastmod>2026-11-26T08:14:15.061Z</lastmod>
         
@@ -282,6 +289,13 @@
     </url>
     
     <url>
+        <loc>https://appworks-tips.com/2025/03/14/260_gmail_as_email_provider/</loc>
+        
+        <lastmod>2026-11-26T08:14:15.056Z</lastmod>
+        
+    </url>
+    
+    <url>
         <loc>https://appworks-tips.com/2025/03/21/261_other_ldap_browser_tool_ldapadmin/</loc>
         
         <lastmod>2026-11-26T08:14:15.056Z</lastmod>
@@ -296,21 +310,14 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2025/03/14/260_gmail_as_email_provider/</loc>
-        
-        <lastmod>2026-11-26T08:14:15.056Z</lastmod>
-        
-    </url>
-    
-    <url>
-        <loc>https://appworks-tips.com/2025/02/21/258a_update_on_25_1/</loc>
+        <loc>https://appworks-tips.com/2025/02/28/258b_update_content_cloud_v_summit/</loc>
         
         <lastmod>2026-11-26T08:14:15.055Z</lastmod>
         
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2025/02/28/258b_update_content_cloud_v_summit/</loc>
+        <loc>https://appworks-tips.com/2025/02/21/258a_update_on_25_1/</loc>
         
         <lastmod>2026-11-26T08:14:15.055Z</lastmod>
         
@@ -324,14 +331,14 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2025/02/14/258_a_new_pim_impl/</loc>
+        <loc>https://appworks-tips.com/2025/01/31/256_crafting_a_custom_artifact/</loc>
         
         <lastmod>2026-11-26T08:14:15.054Z</lastmod>
         
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2025/01/31/256_crafting_a_custom_artifact/</loc>
+        <loc>https://appworks-tips.com/2025/02/14/258_a_new_pim_impl/</loc>
         
         <lastmod>2026-11-26T08:14:15.054Z</lastmod>
         
@@ -387,14 +394,14 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2024/12/06/248a_update_enterprise_world_v_pass/</loc>
+        <loc>https://appworks-tips.com/2024/11/29/248_implement_worst_case_scenario/</loc>
         
         <lastmod>2026-11-26T08:14:15.049Z</lastmod>
         
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2024/11/29/248_implement_worst_case_scenario/</loc>
+        <loc>https://appworks-tips.com/2024/12/06/248a_update_enterprise_world_v_pass/</loc>
         
         <lastmod>2026-11-26T08:14:15.049Z</lastmod>
         
@@ -457,14 +464,14 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2024/09/27/241_add_admin_homepage_in_runtime/</loc>
+        <loc>https://appworks-tips.com/2024/10/04/242_stay_in_case_with_task_hack/</loc>
         
         <lastmod>2026-11-26T08:14:15.045Z</lastmod>
         
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2024/10/04/242_stay_in_case_with_task_hack/</loc>
+        <loc>https://appworks-tips.com/2024/09/27/241_add_admin_homepage_in_runtime/</loc>
         
         <lastmod>2026-11-26T08:14:15.045Z</lastmod>
         
@@ -520,6 +527,13 @@
     </url>
     
     <url>
+        <loc>https://appworks-tips.com/2024/07/19/232_db_password_change/</loc>
+        
+        <lastmod>2026-11-26T08:14:15.041Z</lastmod>
+        
+    </url>
+    
+    <url>
         <loc>https://appworks-tips.com/2024/07/12/231_popup_fix_manual_task/</loc>
         
         <lastmod>2026-11-26T08:14:15.041Z</lastmod>
@@ -534,21 +548,14 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2024/07/19/232_db_password_change/</loc>
-        
-        <lastmod>2026-11-26T08:14:15.041Z</lastmod>
-        
-    </url>
-    
-    <url>
-        <loc>https://appworks-tips.com/2024/07/05/230_other_protocol_in_link/</loc>
+        <loc>https://appworks-tips.com/2024/06/28/229_anonymous_access/</loc>
         
         <lastmod>2026-11-26T08:14:15.040Z</lastmod>
         
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2024/06/28/229_anonymous_access/</loc>
+        <loc>https://appworks-tips.com/2024/07/05/230_other_protocol_in_link/</loc>
         
         <lastmod>2026-11-26T08:14:15.040Z</lastmod>
         
@@ -562,13 +569,6 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2024/06/21/228_weird_lifecycle_implementation/</loc>
-        
-        <lastmod>2026-11-26T08:14:15.039Z</lastmod>
-        
-    </url>
-    
-    <url>
         <loc>https://appworks-tips.com/2024/06/14/227_serve_the_mobile_user/</loc>
         
         <lastmod>2026-11-26T08:14:15.039Z</lastmod>
@@ -576,7 +576,14 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2024/05/24/224_custom_vs_subtype_identity_entity_in_db/</loc>
+        <loc>https://appworks-tips.com/2024/06/21/228_weird_lifecycle_implementation/</loc>
+        
+        <lastmod>2026-11-26T08:14:15.039Z</lastmod>
+        
+    </url>
+    
+    <url>
+        <loc>https://appworks-tips.com/2024/05/31/225_bb_on_subtype_entity/</loc>
         
         <lastmod>2026-11-26T08:14:15.038Z</lastmod>
         
@@ -590,16 +597,9 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2024/05/31/225_bb_on_subtype_entity/</loc>
+        <loc>https://appworks-tips.com/2024/05/24/224_custom_vs_subtype_identity_entity_in_db/</loc>
         
         <lastmod>2026-11-26T08:14:15.038Z</lastmod>
-        
-    </url>
-    
-    <url>
-        <loc>https://appworks-tips.com/2024/04/26/221_saved_search_entity_to_find_cases/</loc>
-        
-        <lastmod>2026-11-26T08:14:15.037Z</lastmod>
         
     </url>
     
@@ -612,6 +612,13 @@
     
     <url>
         <loc>https://appworks-tips.com/2024/05/03/222_add_runtime_refs_to_project/</loc>
+        
+        <lastmod>2026-11-26T08:14:15.037Z</lastmod>
+        
+    </url>
+    
+    <url>
+        <loc>https://appworks-tips.com/2024/04/26/221_saved_search_entity_to_find_cases/</loc>
         
         <lastmod>2026-11-26T08:14:15.037Z</lastmod>
         
@@ -632,14 +639,14 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2024/03/22/217_retry_option_service_call_bpm/</loc>
+        <loc>https://appworks-tips.com/2024/04/05/219_debugging_bpm_with_sub_bpm/</loc>
         
         <lastmod>2026-11-26T08:14:15.035Z</lastmod>
         
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2024/04/05/219_debugging_bpm_with_sub_bpm/</loc>
+        <loc>https://appworks-tips.com/2024/03/22/217_retry_option_service_call_bpm/</loc>
         
         <lastmod>2026-11-26T08:14:15.035Z</lastmod>
         
@@ -653,14 +660,14 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2024/03/08/215_the_cache_of_dynamic_enums_exposed/</loc>
+        <loc>https://appworks-tips.com/2024/03/01/214_get_history_data_after_entity_is_gone/</loc>
         
         <lastmod>2026-11-26T08:14:15.034Z</lastmod>
         
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2024/03/01/214_get_history_data_after_entity_is_gone/</loc>
+        <loc>https://appworks-tips.com/2024/03/08/215_the_cache_of_dynamic_enums_exposed/</loc>
         
         <lastmod>2026-11-26T08:14:15.034Z</lastmod>
         
@@ -688,6 +695,13 @@
     </url>
     
     <url>
+        <loc>https://appworks-tips.com/2024/02/02/210_install_cars_in_distributed_mode_ha/</loc>
+        
+        <lastmod>2026-11-26T08:14:15.032Z</lastmod>
+        
+    </url>
+    
+    <url>
         <loc>https://appworks-tips.com/2024/01/26/209_deadlines_and_escalation_with_alerts/</loc>
         
         <lastmod>2026-11-26T08:14:15.032Z</lastmod>
@@ -696,13 +710,6 @@
     
     <url>
         <loc>https://appworks-tips.com/2024/02/09/211_install_awp_in_distributed_mode_ha/</loc>
-        
-        <lastmod>2026-11-26T08:14:15.032Z</lastmod>
-        
-    </url>
-    
-    <url>
-        <loc>https://appworks-tips.com/2024/02/02/210_install_cars_in_distributed_mode_ha/</loc>
         
         <lastmod>2026-11-26T08:14:15.032Z</lastmod>
         
@@ -730,13 +737,6 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2023/12/29/206_generate_documentation_from_annotations/</loc>
-        
-        <lastmod>2026-11-26T08:14:15.029Z</lastmod>
-        
-    </url>
-    
-    <url>
         <loc>https://appworks-tips.com/2024/01/05/207_link_props_with_dropdown_series/</loc>
         
         <lastmod>2026-11-26T08:14:15.029Z</lastmod>
@@ -744,14 +744,21 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2023/12/15/204_connect_source_control_after_project_creation/</loc>
+        <loc>https://appworks-tips.com/2023/12/29/206_generate_documentation_from_annotations/</loc>
+        
+        <lastmod>2026-11-26T08:14:15.029Z</lastmod>
+        
+    </url>
+    
+    <url>
+        <loc>https://appworks-tips.com/2023/12/08/203_auto_assign_cases_tasks/</loc>
         
         <lastmod>2026-11-26T08:14:15.028Z</lastmod>
         
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2023/12/08/203_auto_assign_cases_tasks/</loc>
+        <loc>https://appworks-tips.com/2023/12/15/204_connect_source_control_after_project_creation/</loc>
         
         <lastmod>2026-11-26T08:14:15.028Z</lastmod>
         
@@ -772,13 +779,6 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2023/11/17/200_speedtest_parallel_processing/</loc>
-        
-        <lastmod>2026-11-26T08:14:15.026Z</lastmod>
-        
-    </url>
-    
-    <url>
         <loc>https://appworks-tips.com/2023/11/10/199_feel_the_power_of_a_form_section/</loc>
         
         <lastmod>2026-11-26T08:14:15.026Z</lastmod>
@@ -786,7 +786,14 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2023/11/03/198_iconize_buttons_with_unicode/</loc>
+        <loc>https://appworks-tips.com/2023/11/17/200_speedtest_parallel_processing/</loc>
+        
+        <lastmod>2026-11-26T08:14:15.026Z</lastmod>
+        
+    </url>
+    
+    <url>
+        <loc>https://appworks-tips.com/2023/10/20/196b_update_enterprise_world_v_pass/</loc>
         
         <lastmod>2026-11-26T08:14:15.025Z</lastmod>
         
@@ -800,7 +807,7 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2023/10/20/196b_update_enterprise_world_v_pass/</loc>
+        <loc>https://appworks-tips.com/2023/11/03/198_iconize_buttons_with_unicode/</loc>
         
         <lastmod>2026-11-26T08:14:15.025Z</lastmod>
         
@@ -863,6 +870,13 @@
     </url>
     
     <url>
+        <loc>https://appworks-tips.com/2023/08/04/187_read_base64_json_from_config/</loc>
+        
+        <lastmod>2026-11-26T08:14:15.020Z</lastmod>
+        
+    </url>
+    
+    <url>
         <loc>https://appworks-tips.com/2023/08/11/188_craft_your_own_connector/</loc>
         
         <lastmod>2026-11-26T08:14:15.020Z</lastmod>
@@ -877,14 +891,7 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2023/08/04/187_read_base64_json_from_config/</loc>
-        
-        <lastmod>2026-11-26T08:14:15.020Z</lastmod>
-        
-    </url>
-    
-    <url>
-        <loc>https://appworks-tips.com/2023/07/28/186_read_from_correct_level_in_xml_store/</loc>
+        <loc>https://appworks-tips.com/2023/07/14/184a_update_on_23_3/</loc>
         
         <lastmod>2026-11-26T08:14:15.019Z</lastmod>
         
@@ -898,21 +905,21 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2023/07/14/184a_update_on_23_3/</loc>
+        <loc>https://appworks-tips.com/2023/07/28/186_read_from_correct_level_in_xml_store/</loc>
         
         <lastmod>2026-11-26T08:14:15.019Z</lastmod>
         
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2023/07/07/184_ways_to_expose_list_data/</loc>
+        <loc>https://appworks-tips.com/2023/06/30/183_versioning_an_entity_instance/</loc>
         
         <lastmod>2026-11-26T08:14:15.018Z</lastmod>
         
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2023/06/30/183_versioning_an_entity_instance/</loc>
+        <loc>https://appworks-tips.com/2023/07/07/184_ways_to_expose_list_data/</loc>
         
         <lastmod>2026-11-26T08:14:15.018Z</lastmod>
         
@@ -947,14 +954,14 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2023/05/19/177c_4_year_anniversary/</loc>
+        <loc>https://appworks-tips.com/2023/05/26/178_playing_with_the_fileconnector/</loc>
         
         <lastmod>2026-11-26T08:14:15.015Z</lastmod>
         
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2023/05/26/178_playing_with_the_fileconnector/</loc>
+        <loc>https://appworks-tips.com/2023/05/19/177c_4_year_anniversary/</loc>
         
         <lastmod>2026-11-26T08:14:15.015Z</lastmod>
         
@@ -975,13 +982,6 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2023/04/21/176_update_date_time_prop_via_bpm_printf/</loc>
-        
-        <lastmod>2026-11-26T08:14:15.013Z</lastmod>
-        
-    </url>
-    
-    <url>
         <loc>https://appworks-tips.com/2023/04/28/177_reset_business_id/</loc>
         
         <lastmod>2026-11-26T08:14:15.013Z</lastmod>
@@ -989,9 +989,9 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2023/03/31/173_set_date_time_field_default_at_12pm/</loc>
+        <loc>https://appworks-tips.com/2023/04/21/176_update_date_time_prop_via_bpm_printf/</loc>
         
-        <lastmod>2026-11-26T08:14:15.011Z</lastmod>
+        <lastmod>2026-11-26T08:14:15.013Z</lastmod>
         
     </url>
     
@@ -1004,6 +1004,13 @@
     
     <url>
         <loc>https://appworks-tips.com/2023/04/07/174_export_project_model_for_reusability/</loc>
+        
+        <lastmod>2026-11-26T08:14:15.011Z</lastmod>
+        
+    </url>
+    
+    <url>
+        <loc>https://appworks-tips.com/2023/03/31/173_set_date_time_field_default_at_12pm/</loc>
         
         <lastmod>2026-11-26T08:14:15.011Z</lastmod>
         
@@ -1031,13 +1038,6 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2023/02/24/169_leverage_the_power_of_jshell/</loc>
-        
-        <lastmod>2026-11-26T08:14:15.009Z</lastmod>
-        
-    </url>
-    
-    <url>
         <loc>https://appworks-tips.com/2023/03/10/171_understand_xds_with_this_guide/</loc>
         
         <lastmod>2026-11-26T08:14:15.009Z</lastmod>
@@ -1052,14 +1052,21 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2023/02/10/167_making_an_entity_abstract_after_usage_in_prd/</loc>
+        <loc>https://appworks-tips.com/2023/02/24/169_leverage_the_power_of_jshell/</loc>
+        
+        <lastmod>2026-11-26T08:14:15.009Z</lastmod>
+        
+    </url>
+    
+    <url>
+        <loc>https://appworks-tips.com/2023/02/03/166a_update_on_23_1/</loc>
         
         <lastmod>2026-11-26T08:14:15.008Z</lastmod>
         
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2023/02/03/166a_update_on_23_1/</loc>
+        <loc>https://appworks-tips.com/2023/02/10/167_making_an_entity_abstract_after_usage_in_prd/</loc>
         
         <lastmod>2026-11-26T08:14:15.008Z</lastmod>
         
@@ -1087,14 +1094,14 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2022/12/30/162_remote_debugging_an_awp_stack_trace/</loc>
+        <loc>https://appworks-tips.com/2023/01/06/163_add_a_custom_icon_on_layout_tab/</loc>
         
         <lastmod>2026-11-26T08:14:15.006Z</lastmod>
         
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2023/01/06/163_add_a_custom_icon_on_layout_tab/</loc>
+        <loc>https://appworks-tips.com/2022/12/30/162_remote_debugging_an_awp_stack_trace/</loc>
         
         <lastmod>2026-11-26T08:14:15.006Z</lastmod>
         
@@ -1115,14 +1122,14 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2022/12/02/158_building_a_custom_notification_icon_in_runtime/</loc>
+        <loc>https://appworks-tips.com/2022/12/09/159_the_new_way_of_eis_connector_usage/</loc>
         
         <lastmod>2026-11-26T08:14:15.004Z</lastmod>
         
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2022/12/09/159_the_new_way_of_eis_connector_usage/</loc>
+        <loc>https://appworks-tips.com/2022/12/02/158_building_a_custom_notification_icon_in_runtime/</loc>
         
         <lastmod>2026-11-26T08:14:15.004Z</lastmod>
         
@@ -1143,13 +1150,6 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2022/11/04/155_combine_form_sections_with_selection_list/</loc>
-        
-        <lastmod>2026-11-26T08:14:15.002Z</lastmod>
-        
-    </url>
-    
-    <url>
         <loc>https://appworks-tips.com/2022/11/11/155a_update_on_22_4/</loc>
         
         <lastmod>2026-11-26T08:14:15.002Z</lastmod>
@@ -1157,14 +1157,21 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2022/10/28/154_clearing_up_magic_of_the_cordys_log_table/</loc>
+        <loc>https://appworks-tips.com/2022/11/04/155_combine_form_sections_with_selection_list/</loc>
+        
+        <lastmod>2026-11-26T08:14:15.002Z</lastmod>
+        
+    </url>
+    
+    <url>
+        <loc>https://appworks-tips.com/2022/10/21/153_cleaning_up_runtime_mess_rtfm/</loc>
         
         <lastmod>2026-11-26T08:14:15.001Z</lastmod>
         
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2022/10/21/153_cleaning_up_runtime_mess_rtfm/</loc>
+        <loc>https://appworks-tips.com/2022/10/28/154_clearing_up_magic_of_the_cordys_log_table/</loc>
         
         <lastmod>2026-11-26T08:14:15.001Z</lastmod>
         
@@ -1206,6 +1213,13 @@
     </url>
     
     <url>
+        <loc>https://appworks-tips.com/2022/09/09/149_relate_two_dynamic_enums/</loc>
+        
+        <lastmod>2026-11-26T08:14:14.997Z</lastmod>
+        
+    </url>
+    
+    <url>
         <loc>https://appworks-tips.com/2022/08/26/147_fill_a_multiline_textfield_via_bpm/</loc>
         
         <lastmod>2026-11-26T08:14:14.997Z</lastmod>
@@ -1220,21 +1234,7 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2022/09/09/149_relate_two_dynamic_enums/</loc>
-        
-        <lastmod>2026-11-26T08:14:14.997Z</lastmod>
-        
-    </url>
-    
-    <url>
         <loc>https://appworks-tips.com/2022/08/19/146_drag_and_drop_between_panels/</loc>
-        
-        <lastmod>2026-11-26T08:14:14.996Z</lastmod>
-        
-    </url>
-    
-    <url>
-        <loc>https://appworks-tips.com/2022/08/05/144a_update_on_22_3/</loc>
         
         <lastmod>2026-11-26T08:14:14.996Z</lastmod>
         
@@ -1248,6 +1248,13 @@
     </url>
     
     <url>
+        <loc>https://appworks-tips.com/2022/08/05/144a_update_on_22_3/</loc>
+        
+        <lastmod>2026-11-26T08:14:14.996Z</lastmod>
+        
+    </url>
+    
+    <url>
         <loc>https://appworks-tips.com/2022/07/15/142_review_advanced_expressions_in_rules/</loc>
         
         <lastmod>2026-11-26T08:14:14.994Z</lastmod>
@@ -1255,14 +1262,14 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2022/07/22/143_archiving_finished_bpm_runtime_instances/</loc>
+        <loc>https://appworks-tips.com/2022/07/29/144_purge_audit_information/</loc>
         
         <lastmod>2026-11-26T08:14:14.994Z</lastmod>
         
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2022/07/29/144_purge_audit_information/</loc>
+        <loc>https://appworks-tips.com/2022/07/22/143_archiving_finished_bpm_runtime_instances/</loc>
         
         <lastmod>2026-11-26T08:14:14.994Z</lastmod>
         
@@ -1290,14 +1297,14 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2022/06/10/138_reuse_bpm_by_multi_entity_context/</loc>
+        <loc>https://appworks-tips.com/2022/06/17/139_dynamic_xpath_for_filtering_multiple_results/</loc>
         
         <lastmod>2026-11-26T08:14:14.992Z</lastmod>
         
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2022/06/17/139_dynamic_xpath_for_filtering_multiple_results/</loc>
+        <loc>https://appworks-tips.com/2022/06/10/138_reuse_bpm_by_multi_entity_context/</loc>
         
         <lastmod>2026-11-26T08:14:14.992Z</lastmod>
         
@@ -1325,14 +1332,14 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2022/05/06/136_keep_track_of_your_bpms_via_bi/</loc>
+        <loc>https://appworks-tips.com/2022/04/29/135_working_with_feature_toggles/</loc>
         
         <lastmod>2026-11-26T08:14:14.989Z</lastmod>
         
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2022/04/29/135_working_with_feature_toggles/</loc>
+        <loc>https://appworks-tips.com/2022/05/06/136_keep_track_of_your_bpms_via_bi/</loc>
         
         <lastmod>2026-11-26T08:14:14.989Z</lastmod>
         
@@ -1360,13 +1367,6 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2022/04/08/132_calling_a_webservice_with_nil/</loc>
-        
-        <lastmod>2026-11-26T08:14:14.987Z</lastmod>
-        
-    </url>
-    
-    <url>
         <loc>https://appworks-tips.com/2022/04/01/131_get_current_user_in_bpm/</loc>
         
         <lastmod>2026-11-26T08:14:14.987Z</lastmod>
@@ -1374,7 +1374,14 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2022/03/11/128_the_power_of_the_external_webservice_configuration/</loc>
+        <loc>https://appworks-tips.com/2022/04/08/132_calling_a_webservice_with_nil/</loc>
+        
+        <lastmod>2026-11-26T08:14:14.987Z</lastmod>
+        
+    </url>
+    
+    <url>
+        <loc>https://appworks-tips.com/2022/03/18/129_the_number_one_tip_on_bpm_activity_flows/</loc>
         
         <lastmod>2026-11-26T08:14:14.986Z</lastmod>
         
@@ -1388,9 +1395,16 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2022/03/18/129_the_number_one_tip_on_bpm_activity_flows/</loc>
+        <loc>https://appworks-tips.com/2022/03/11/128_the_power_of_the_external_webservice_configuration/</loc>
         
         <lastmod>2026-11-26T08:14:14.986Z</lastmod>
+        
+    </url>
+    
+    <url>
+        <loc>https://appworks-tips.com/2022/02/25/127c_your_final_destination_on_xecm_preparation/</loc>
+        
+        <lastmod>2026-11-26T08:14:14.985Z</lastmod>
         
     </url>
     
@@ -1403,13 +1417,6 @@
     
     <url>
         <loc>https://appworks-tips.com/2022/03/04/127d_extend_connected_ws_into_awp_via_business_ws/</loc>
-        
-        <lastmod>2026-11-26T08:14:14.985Z</lastmod>
-        
-    </url>
-    
-    <url>
-        <loc>https://appworks-tips.com/2022/02/25/127c_your_final_destination_on_xecm_preparation/</loc>
         
         <lastmod>2026-11-26T08:14:14.985Z</lastmod>
         
@@ -1430,14 +1437,14 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2022/01/21/126_what_is_saved_in_the_database_for_a_bpm_service_container/</loc>
+        <loc>https://appworks-tips.com/2022/01/28/126a_update_on_22_1/</loc>
         
         <lastmod>2026-11-26T08:14:14.983Z</lastmod>
         
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2022/01/28/126a_update_on_22_1/</loc>
+        <loc>https://appworks-tips.com/2022/01/21/126_what_is_saved_in_the_database_for_a_bpm_service_container/</loc>
         
         <lastmod>2026-11-26T08:14:14.983Z</lastmod>
         
@@ -1542,13 +1549,6 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2021/10/08/114_play_along_with_the_scheduler/</loc>
-        
-        <lastmod>2026-11-26T08:14:14.974Z</lastmod>
-        
-    </url>
-    
-    <url>
         <loc>https://appworks-tips.com/2021/10/01/113_bring_life_in_the_documentum_connector/</loc>
         
         <lastmod>2026-11-26T08:14:14.974Z</lastmod>
@@ -1556,9 +1556,9 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2021/09/24/112_install_documentum_with_this_ultimate_guide_21.2/</loc>
+        <loc>https://appworks-tips.com/2021/10/08/114_play_along_with_the_scheduler/</loc>
         
-        <lastmod>2026-11-26T08:14:14.973Z</lastmod>
+        <lastmod>2026-11-26T08:14:14.974Z</lastmod>
         
     </url>
     
@@ -1570,9 +1570,23 @@
     </url>
     
     <url>
+        <loc>https://appworks-tips.com/2021/09/24/112_install_documentum_with_this_ultimate_guide_21.2/</loc>
+        
+        <lastmod>2026-11-26T08:14:14.973Z</lastmod>
+        
+    </url>
+    
+    <url>
         <loc>https://appworks-tips.com/2021/09/10/110_bpm_subprocess_vs_bpm_webservice/</loc>
         
         <lastmod>2026-11-26T08:14:14.972Z</lastmod>
+        
+    </url>
+    
+    <url>
+        <loc>https://appworks-tips.com/2021/08/27/108_use_videojs_to_view_video_content/</loc>
+        
+        <lastmod>2026-11-26T08:14:14.971Z</lastmod>
         
     </url>
     
@@ -1591,9 +1605,9 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2021/08/27/108_use_videojs_to_view_video_content/</loc>
+        <loc>https://appworks-tips.com/2021/08/06/106_two_tips_on_skipping_an_activity/</loc>
         
-        <lastmod>2026-11-26T08:14:14.971Z</lastmod>
+        <lastmod>2026-11-26T08:14:14.970Z</lastmod>
         
     </url>
     
@@ -1606,13 +1620,6 @@
     
     <url>
         <loc>https://appworks-tips.com/2021/07/30/105_a_secret_custom_call_in_the_xpath_editor_exposed/</loc>
-        
-        <lastmod>2026-11-26T08:14:14.970Z</lastmod>
-        
-    </url>
-    
-    <url>
-        <loc>https://appworks-tips.com/2021/08/06/106_two_tips_on_skipping_an_activity/</loc>
         
         <lastmod>2026-11-26T08:14:14.970Z</lastmod>
         
@@ -1640,13 +1647,6 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2021/06/25/100_how_to_use_the_northwind_database_example_data/</loc>
-        
-        <lastmod>2026-11-26T08:14:14.968Z</lastmod>
-        
-    </url>
-    
-    <url>
         <loc>https://appworks-tips.com/2021/07/02/101_the_trick_to_bring_roles_alive_in_the_identity_package/</loc>
         
         <lastmod>2026-11-26T08:14:14.968Z</lastmod>
@@ -1654,14 +1654,21 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2021/06/04/097_the_number_one_tip_on_bpm_message_mapping/</loc>
+        <loc>https://appworks-tips.com/2021/06/25/100_how_to_use_the_northwind_database_example_data/</loc>
+        
+        <lastmod>2026-11-26T08:14:14.968Z</lastmod>
+        
+    </url>
+    
+    <url>
+        <loc>https://appworks-tips.com/2021/06/11/098_load_a_homepage_into_a_homepage/</loc>
         
         <lastmod>2026-11-26T08:14:14.967Z</lastmod>
         
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2021/06/11/098_load_a_homepage_into_a_homepage/</loc>
+        <loc>https://appworks-tips.com/2021/06/04/097_the_number_one_tip_on_bpm_message_mapping/</loc>
         
         <lastmod>2026-11-26T08:14:14.967Z</lastmod>
         
@@ -1717,14 +1724,14 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2021/04/16/092a_update_enterprise_world_digital/</loc>
+        <loc>https://appworks-tips.com/2021/04/09/092_is_apache_directory_studio_a_replacement_for_cmc/</loc>
         
         <lastmod>2026-11-26T08:14:14.963Z</lastmod>
         
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2021/04/09/092_is_apache_directory_studio_a_replacement_for_cmc/</loc>
+        <loc>https://appworks-tips.com/2021/04/16/092a_update_enterprise_world_digital/</loc>
         
         <lastmod>2026-11-26T08:14:14.963Z</lastmod>
         
@@ -1738,14 +1745,14 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2021/03/26/090_your_golden_ticket_to_a_m_i_tasks_in_a_lifecycle/</loc>
+        <loc>https://appworks-tips.com/2021/04/02/091_the_magic_of_crafting_a_custom_document_store/</loc>
         
         <lastmod>2026-11-26T08:14:14.962Z</lastmod>
         
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2021/04/02/091_the_magic_of_crafting_a_custom_document_store/</loc>
+        <loc>https://appworks-tips.com/2021/03/26/090_your_golden_ticket_to_a_m_i_tasks_in_a_lifecycle/</loc>
         
         <lastmod>2026-11-26T08:14:14.962Z</lastmod>
         
@@ -1773,13 +1780,6 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2021/02/19/085_the_art_of_playing_with_caf_files/</loc>
-        
-        <lastmod>2026-11-26T08:14:14.960Z</lastmod>
-        
-    </url>
-    
-    <url>
         <loc>https://appworks-tips.com/2021/02/26/086_deployment_of_a_language_pack/</loc>
         
         <lastmod>2026-11-26T08:14:14.960Z</lastmod>
@@ -1787,14 +1787,21 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2021/01/29/083_consuming_the_identity_package/</loc>
+        <loc>https://appworks-tips.com/2021/02/19/085_the_art_of_playing_with_caf_files/</loc>
+        
+        <lastmod>2026-11-26T08:14:14.960Z</lastmod>
+        
+    </url>
+    
+    <url>
+        <loc>https://appworks-tips.com/2021/02/05/083a_installation_survival_guide_update_21_1/</loc>
         
         <lastmod>2026-11-26T08:14:14.959Z</lastmod>
         
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2021/02/05/083a_installation_survival_guide_update_21_1/</loc>
+        <loc>https://appworks-tips.com/2021/01/29/083_consuming_the_identity_package/</loc>
         
         <lastmod>2026-11-26T08:14:14.959Z</lastmod>
         
@@ -1829,14 +1836,14 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2020/12/11/076_let_us_call_some_rest_from_an_xform/</loc>
+        <loc>https://appworks-tips.com/2020/12/25/078_developing_an_interceptor_for_the_uddi_connector/</loc>
         
         <lastmod>2026-11-26T08:14:14.955Z</lastmod>
         
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2020/12/25/078_developing_an_interceptor_for_the_uddi_connector/</loc>
+        <loc>https://appworks-tips.com/2020/12/11/076_let_us_call_some_rest_from_an_xform/</loc>
         
         <lastmod>2026-11-26T08:14:14.955Z</lastmod>
         
@@ -1864,14 +1871,14 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2020/11/06/071_lets_develop_an_eis_connector/</loc>
+        <loc>https://appworks-tips.com/2020/11/13/072_build_your_solution_with_the_cli/</loc>
         
         <lastmod>2026-11-26T08:14:14.953Z</lastmod>
         
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2020/11/13/072_build_your_solution_with_the_cli/</loc>
+        <loc>https://appworks-tips.com/2020/11/06/071_lets_develop_an_eis_connector/</loc>
         
         <lastmod>2026-11-26T08:14:14.953Z</lastmod>
         
@@ -1892,14 +1899,14 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2020/10/09/069_playing_with_lifecycle_state_conditions/</loc>
+        <loc>https://appworks-tips.com/2020/10/16/070_the_tricks_on_regex_field_validation/</loc>
         
         <lastmod>2026-11-26T08:14:14.951Z</lastmod>
         
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2020/10/16/070_the_tricks_on_regex_field_validation/</loc>
+        <loc>https://appworks-tips.com/2020/10/09/069_playing_with_lifecycle_state_conditions/</loc>
         
         <lastmod>2026-11-26T08:14:14.951Z</lastmod>
         
@@ -1955,14 +1962,14 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2020/08/28/063_your_final_destination_on_consuming_json_data_via_rest/</loc>
+        <loc>https://appworks-tips.com/2020/08/21/062_the_art_of_creating_a_singleton_entity/</loc>
         
         <lastmod>2026-11-26T08:14:14.948Z</lastmod>
         
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2020/08/21/062_the_art_of_creating_a_singleton_entity/</loc>
+        <loc>https://appworks-tips.com/2020/08/28/063_your_final_destination_on_consuming_json_data_via_rest/</loc>
         
         <lastmod>2026-11-26T08:14:14.948Z</lastmod>
         
@@ -1990,6 +1997,13 @@
     </url>
     
     <url>
+        <loc>https://appworks-tips.com/2020/07/17/057a_installation_survival_guide_update_20_3/</loc>
+        
+        <lastmod>2026-11-26T08:14:14.946Z</lastmod>
+        
+    </url>
+    
+    <url>
         <loc>https://appworks-tips.com/2020/07/24/058_simple_steps_on_importing_entities_from_database_table/</loc>
         
         <lastmod>2026-11-26T08:14:14.946Z</lastmod>
@@ -1997,9 +2011,9 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2020/07/17/057a_installation_survival_guide_update_20_3/</loc>
+        <loc>https://appworks-tips.com/2020/07/03/056_your_best_shot_on_monitoring_lifecycles_with_cim/</loc>
         
-        <lastmod>2026-11-26T08:14:14.946Z</lastmod>
+        <lastmod>2026-11-26T08:14:14.945Z</lastmod>
         
     </url>
     
@@ -2011,9 +2025,9 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2020/07/03/056_your_best_shot_on_monitoring_lifecycles_with_cim/</loc>
+        <loc>https://appworks-tips.com/2020/06/12/053_easy_steps_to_make_the_appworks_gateway_available/</loc>
         
-        <lastmod>2026-11-26T08:14:14.945Z</lastmod>
+        <lastmod>2026-11-26T08:14:14.944Z</lastmod>
         
     </url>
     
@@ -2026,13 +2040,6 @@
     
     <url>
         <loc>https://appworks-tips.com/2020/06/19/054_playing_with_the_mobile_building_blocks/</loc>
-        
-        <lastmod>2026-11-26T08:14:14.944Z</lastmod>
-        
-    </url>
-    
-    <url>
-        <loc>https://appworks-tips.com/2020/06/12/053_easy_steps_to_make_the_appworks_gateway_available/</loc>
         
         <lastmod>2026-11-26T08:14:14.944Z</lastmod>
         
@@ -2053,14 +2060,14 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2020/05/01/048_exceed_number_of_follow_up_zeros/</loc>
+        <loc>https://appworks-tips.com/2020/05/08/049_deleting_an_entity_the_proper_way/</loc>
         
         <lastmod>2026-11-26T08:14:14.942Z</lastmod>
         
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2020/05/08/049_deleting_an_entity_the_proper_way/</loc>
+        <loc>https://appworks-tips.com/2020/05/01/048_exceed_number_of_follow_up_zeros/</loc>
         
         <lastmod>2026-11-26T08:14:14.942Z</lastmod>
         
@@ -2074,13 +2081,6 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2020/04/17/046b_update_enterprise_world_digital/</loc>
-        
-        <lastmod>2026-11-26T08:14:14.941Z</lastmod>
-        
-    </url>
-    
-    <url>
         <loc>https://appworks-tips.com/2020/04/24/047_a_dive_on_how_long_is_a_long_text/</loc>
         
         <lastmod>2026-11-26T08:14:14.941Z</lastmod>
@@ -2088,9 +2088,9 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2020/04/03/046_next_level_form_creation/</loc>
+        <loc>https://appworks-tips.com/2020/04/17/046b_update_enterprise_world_digital/</loc>
         
-        <lastmod>2026-11-26T08:14:14.940Z</lastmod>
+        <lastmod>2026-11-26T08:14:14.941Z</lastmod>
         
     </url>
     
@@ -2102,16 +2102,16 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2020/03/27/045_how_to_create_conditional_value_assistance_on_two_props/</loc>
+        <loc>https://appworks-tips.com/2020/04/03/046_next_level_form_creation/</loc>
         
-        <lastmod>2026-11-26T08:14:14.939Z</lastmod>
+        <lastmod>2026-11-26T08:14:14.940Z</lastmod>
         
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2020/03/06/042_your_guide_on_creating_a_dynamic_enumerated_text_property/</loc>
+        <loc>https://appworks-tips.com/2020/03/27/045_how_to_create_conditional_value_assistance_on_two_props/</loc>
         
-        <lastmod>2026-11-26T08:14:14.938Z</lastmod>
+        <lastmod>2026-11-26T08:14:14.939Z</lastmod>
         
     </url>
     
@@ -2130,14 +2130,21 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2020/02/14/039_the_best_guide_on_entity_property_creation/</loc>
+        <loc>https://appworks-tips.com/2020/03/06/042_your_guide_on_creating_a_dynamic_enumerated_text_property/</loc>
+        
+        <lastmod>2026-11-26T08:14:14.938Z</lastmod>
+        
+    </url>
+    
+    <url>
+        <loc>https://appworks-tips.com/2020/02/21/040_your_guide_on_playing_with_progression_bars/</loc>
         
         <lastmod>2026-11-26T08:14:14.937Z</lastmod>
         
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2020/02/21/040_your_guide_on_playing_with_progression_bars/</loc>
+        <loc>https://appworks-tips.com/2020/02/14/039_the_best_guide_on_entity_property_creation/</loc>
         
         <lastmod>2026-11-26T08:14:14.937Z</lastmod>
         
@@ -2151,7 +2158,7 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2020/01/24/036_pim_brings_bpm_monitoring_to_the_next_level/</loc>
+        <loc>https://appworks-tips.com/2020/02/07/038_an_overview_on_the_building_blocks_categories/</loc>
         
         <lastmod>2026-11-26T08:14:14.936Z</lastmod>
         
@@ -2165,7 +2172,7 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2020/02/07/038_an_overview_on_the_building_blocks_categories/</loc>
+        <loc>https://appworks-tips.com/2020/01/24/036_pim_brings_bpm_monitoring_to_the_next_level/</loc>
         
         <lastmod>2026-11-26T08:14:14.936Z</lastmod>
         
@@ -2214,13 +2221,6 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2019/12/06/029_update_your_license_the_proper_way/</loc>
-        
-        <lastmod>2026-11-26T08:14:14.932Z</lastmod>
-        
-    </url>
-    
-    <url>
         <loc>https://appworks-tips.com/2019/11/29/028a_installation_survival_guide_update_16_7/</loc>
         
         <lastmod>2026-11-26T08:14:14.932Z</lastmod>
@@ -2228,9 +2228,9 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2019/11/15/027_the_secret_of_successful_installing_tomcat/</loc>
+        <loc>https://appworks-tips.com/2019/12/06/029_update_your_license_the_proper_way/</loc>
         
-        <lastmod>2026-11-26T08:14:14.931Z</lastmod>
+        <lastmod>2026-11-26T08:14:14.932Z</lastmod>
         
     </url>
     
@@ -2242,9 +2242,9 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2019/11/01/025_the_most_important_explorer_artifacts_explained/</loc>
+        <loc>https://appworks-tips.com/2019/11/15/027_the_secret_of_successful_installing_tomcat/</loc>
         
-        <lastmod>2026-11-26T08:14:14.930Z</lastmod>
+        <lastmod>2026-11-26T08:14:14.931Z</lastmod>
         
     </url>
     
@@ -2256,7 +2256,14 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2019/10/18/023_explaining_the_art_of_entity_identification/</loc>
+        <loc>https://appworks-tips.com/2019/11/01/025_the_most_important_explorer_artifacts_explained/</loc>
+        
+        <lastmod>2026-11-26T08:14:14.930Z</lastmod>
+        
+    </url>
+    
+    <url>
+        <loc>https://appworks-tips.com/2019/10/25/024_an_overview_of_the_low_code_workspace/</loc>
         
         <lastmod>2026-11-26T08:14:14.929Z</lastmod>
         
@@ -2270,16 +2277,9 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2019/10/25/024_an_overview_of_the_low_code_workspace/</loc>
+        <loc>https://appworks-tips.com/2019/10/18/023_explaining_the_art_of_entity_identification/</loc>
         
         <lastmod>2026-11-26T08:14:14.929Z</lastmod>
-        
-    </url>
-    
-    <url>
-        <loc>https://appworks-tips.com/2019/10/04/021_the_first_baby_steps_on_validating_publishing_and_testing/</loc>
-        
-        <lastmod>2026-11-26T08:14:14.928Z</lastmod>
         
     </url>
     
@@ -2291,9 +2291,9 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2019/09/06/017_the_secrets_of_successful_crafting_entities/</loc>
+        <loc>https://appworks-tips.com/2019/10/04/021_the_first_baby_steps_on_validating_publishing_and_testing/</loc>
         
-        <lastmod>2026-11-26T08:14:14.927Z</lastmod>
+        <lastmod>2026-11-26T08:14:14.928Z</lastmod>
         
     </url>
     
@@ -2312,14 +2312,21 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2019/08/23/015_the_lazy_installation_to_make_svn_available/</loc>
+        <loc>https://appworks-tips.com/2019/09/06/017_the_secrets_of_successful_crafting_entities/</loc>
+        
+        <lastmod>2026-11-26T08:14:14.927Z</lastmod>
+        
+    </url>
+    
+    <url>
+        <loc>https://appworks-tips.com/2019/08/30/016_make_workspaces_and_project_structure_work_for_you/</loc>
         
         <lastmod>2026-11-26T08:14:14.926Z</lastmod>
         
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2019/08/30/016_make_workspaces_and_project_structure_work_for_you/</loc>
+        <loc>https://appworks-tips.com/2019/08/23/015_the_lazy_installation_to_make_svn_available/</loc>
         
         <lastmod>2026-11-26T08:14:14.926Z</lastmod>
         
@@ -2382,13 +2389,6 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2019/06/14/005_a_few_quick_tips_to_help_you_install_java/</loc>
-        
-        <lastmod>2026-11-26T08:14:14.922Z</lastmod>
-        
-    </url>
-    
-    <url>
         <loc>https://appworks-tips.com/2019/06/21/006_the_secret_of_successful_installing_tomee/</loc>
         
         <lastmod>2026-11-26T08:14:14.922Z</lastmod>
@@ -2396,14 +2396,21 @@
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2019/05/31/003_an_appworks_license_in_5_amazing_steps/</loc>
+        <loc>https://appworks-tips.com/2019/06/14/005_a_few_quick_tips_to_help_you_install_java/</loc>
+        
+        <lastmod>2026-11-26T08:14:14.922Z</lastmod>
+        
+    </url>
+    
+    <url>
+        <loc>https://appworks-tips.com/2019/06/07/004_back_to_the_basics_with_rhel/</loc>
         
         <lastmod>2026-11-26T08:14:14.921Z</lastmod>
         
     </url>
     
     <url>
-        <loc>https://appworks-tips.com/2019/06/07/004_back_to_the_basics_with_rhel/</loc>
+        <loc>https://appworks-tips.com/2019/05/31/003_an_appworks_license_in_5_amazing_steps/</loc>
         
         <lastmod>2026-11-26T08:14:14.921Z</lastmod>
         
