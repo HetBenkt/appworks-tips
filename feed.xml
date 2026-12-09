@@ -12,7 +12,24 @@
   <rights>All rights reserved 2026, Antal Bos</rights>
   <subtitle>Installments, thoughts, tricks and ideas</subtitle>
   <title>OpenText™ Process Automation Tips</title>
-  <updated>2026-12-02T20:10:00.474Z</updated>
+  <updated>2026-12-09T21:52:03.398Z</updated>
+  <entry>
+    <author>
+      <name>Antal Bos</name>
+      <email>contact@appworks-tips.com</email>
+    </author>
+    <category term="Development" scheme="https://appworks-tips.com/categories/Development/"/>
+    <category term="ProcessAutomation" scheme="https://appworks-tips.com/tags/ProcessAutomation/"/>
+    <category term="OpenText" scheme="https://appworks-tips.com/tags/OpenText/"/>
+    <category term="Toggle" scheme="https://appworks-tips.com/tags/Toggle/"/>
+    <category term="Feature" scheme="https://appworks-tips.com/tags/Feature/"/>
+    <id>https://appworks-tips.com/2026/12/11/341_exposing_feature_toggle_connector/</id>
+    <link href="https://appworks-tips.com/2026/12/11/341_exposing_feature_toggle_connector/"/>
+    <published>2026-12-11T12:00:00.000Z</published>
+    <summary>Clearly, there is always a shorter route...</summary>
+    <title>The eXposure of a secret service call you need to be aware of</title>
+    <updated>2026-12-09T21:52:03.398Z</updated>
+  </entry>
   <entry>
     <author>
       <name>Antal Bos</name>
@@ -37,9 +54,9 @@
     </author>
     <category term="Release" scheme="https://appworks-tips.com/categories/Release/"/>
     <category term="VM" scheme="https://appworks-tips.com/tags/VM/"/>
-    <category term="Installation" scheme="https://appworks-tips.com/tags/Installation/"/>
     <category term="ProcessAutomation" scheme="https://appworks-tips.com/tags/ProcessAutomation/"/>
     <category term="OpenText" scheme="https://appworks-tips.com/tags/OpenText/"/>
+    <category term="Installation" scheme="https://appworks-tips.com/tags/Installation/"/>
     <category term="Release" scheme="https://appworks-tips.com/tags/Release/"/>
     <id>https://appworks-tips.com/2026/11/27/339a_update_on_26_4/</id>
     <link href="https://appworks-tips.com/2026/11/27/339a_update_on_26_4/"/>
@@ -56,8 +73,8 @@
     <category term="Development" scheme="https://appworks-tips.com/categories/Development/"/>
     <category term="ProcessAutomation" scheme="https://appworks-tips.com/tags/ProcessAutomation/"/>
     <category term="OpenText" scheme="https://appworks-tips.com/tags/OpenText/"/>
-    <category term="History" scheme="https://appworks-tips.com/tags/History/"/>
     <category term="Cleaning" scheme="https://appworks-tips.com/tags/Cleaning/"/>
+    <category term="History" scheme="https://appworks-tips.com/tags/History/"/>
     <id>https://appworks-tips.com/2026/11/20/339_calculate_no_of_relations_the_correct_way/</id>
     <link href="https://appworks-tips.com/2026/11/20/339_calculate_no_of_relations_the_correct_way/"/>
     <published>2026-11-20T12:00:00.000Z</published>
@@ -91,8 +108,8 @@
     <category term="Management" scheme="https://appworks-tips.com/categories/Management/"/>
     <category term="ProcessAutomation" scheme="https://appworks-tips.com/tags/ProcessAutomation/"/>
     <category term="OpenText" scheme="https://appworks-tips.com/tags/OpenText/"/>
-    <category term="History" scheme="https://appworks-tips.com/tags/History/"/>
     <category term="Cleaning" scheme="https://appworks-tips.com/tags/Cleaning/"/>
+    <category term="History" scheme="https://appworks-tips.com/tags/History/"/>
     <id>https://appworks-tips.com/2026/11/06/338_cleanup_entity_history/</id>
     <link href="https://appworks-tips.com/2026/11/06/338_cleanup_entity_history/"/>
     <published>2026-11-06T12:00:00.000Z</published>
@@ -194,8 +211,8 @@
     <category term="Development" scheme="https://appworks-tips.com/categories/Development/"/>
     <category term="ProcessAutomation" scheme="https://appworks-tips.com/tags/ProcessAutomation/"/>
     <category term="OpenText" scheme="https://appworks-tips.com/tags/OpenText/"/>
-    <category term="N8N" scheme="https://appworks-tips.com/tags/N8N/"/>
     <category term="Services" scheme="https://appworks-tips.com/tags/Services/"/>
+    <category term="N8N" scheme="https://appworks-tips.com/tags/N8N/"/>
     <id>https://appworks-tips.com/2026/09/25/332_three_ways_to_call_opa_from_n8n/</id>
     <link href="https://appworks-tips.com/2026/09/25/332_three_ways_to_call_opa_from_n8n/"/>
     <published>2026-09-25T12:00:00.000Z</published>
@@ -211,8 +228,8 @@
     <category term="Development" scheme="https://appworks-tips.com/categories/Development/"/>
     <category term="ProcessAutomation" scheme="https://appworks-tips.com/tags/ProcessAutomation/"/>
     <category term="OpenText" scheme="https://appworks-tips.com/tags/OpenText/"/>
-    <category term="N8N" scheme="https://appworks-tips.com/tags/N8N/"/>
     <category term="Services" scheme="https://appworks-tips.com/tags/Services/"/>
+    <category term="N8N" scheme="https://appworks-tips.com/tags/N8N/"/>
     <id>https://appworks-tips.com/2026/09/18/331_play_with_n8n/</id>
     <link href="https://appworks-tips.com/2026/09/18/331_play_with_n8n/"/>
     <published>2026-09-18T12:00:00.000Z</published>
@@ -453,8 +470,8 @@
     <category term="ProcessAutomation" scheme="https://appworks-tips.com/tags/ProcessAutomation/"/>
     <category term="OpenText" scheme="https://appworks-tips.com/tags/OpenText/"/>
     <category term="SOAP" scheme="https://appworks-tips.com/tags/SOAP/"/>
-    <category term="REST" scheme="https://appworks-tips.com/tags/REST/"/>
     <category term="WebService" scheme="https://appworks-tips.com/tags/WebService/"/>
+    <category term="REST" scheme="https://appworks-tips.com/tags/REST/"/>
     <id>https://appworks-tips.com/2026/06/12/317_convert_platform_rest_call_into_soap_call/</id>
     <link href="https://appworks-tips.com/2026/06/12/317_convert_platform_rest_call_into_soap_call/"/>
     <published>2026-06-12T12:00:00.000Z</published>
@@ -487,9 +504,9 @@
     </author>
     <category term="Release" scheme="https://appworks-tips.com/categories/Release/"/>
     <category term="VM" scheme="https://appworks-tips.com/tags/VM/"/>
-    <category term="Installation" scheme="https://appworks-tips.com/tags/Installation/"/>
     <category term="ProcessAutomation" scheme="https://appworks-tips.com/tags/ProcessAutomation/"/>
     <category term="OpenText" scheme="https://appworks-tips.com/tags/OpenText/"/>
+    <category term="Installation" scheme="https://appworks-tips.com/tags/Installation/"/>
     <category term="Release" scheme="https://appworks-tips.com/tags/Release/"/>
     <id>https://appworks-tips.com/2026/05/29/315b_update_on_26_2/</id>
     <link href="https://appworks-tips.com/2026/05/29/315b_update_on_26_2/"/>
@@ -561,8 +578,8 @@
     <category term="Management" scheme="https://appworks-tips.com/categories/Management/"/>
     <category term="ProcessAutomation" scheme="https://appworks-tips.com/tags/ProcessAutomation/"/>
     <category term="OpenText" scheme="https://appworks-tips.com/tags/OpenText/"/>
-    <category term="NGINX" scheme="https://appworks-tips.com/tags/NGINX/"/>
     <category term="Security" scheme="https://appworks-tips.com/tags/Security/"/>
+    <category term="NGINX" scheme="https://appworks-tips.com/tags/NGINX/"/>
     <category term="SSL" scheme="https://appworks-tips.com/tags/SSL/"/>
     <category term="HTTPS" scheme="https://appworks-tips.com/tags/HTTPS/"/>
     <id>https://appworks-tips.com/2026/05/01/313_https_with_ssl_over_nginx/</id>
@@ -749,9 +766,9 @@
     </author>
     <category term="Release" scheme="https://appworks-tips.com/categories/Release/"/>
     <category term="VM" scheme="https://appworks-tips.com/tags/VM/"/>
-    <category term="Installation" scheme="https://appworks-tips.com/tags/Installation/"/>
     <category term="ProcessAutomation" scheme="https://appworks-tips.com/tags/ProcessAutomation/"/>
     <category term="OpenText" scheme="https://appworks-tips.com/tags/OpenText/"/>
+    <category term="Installation" scheme="https://appworks-tips.com/tags/Installation/"/>
     <category term="Release" scheme="https://appworks-tips.com/tags/Release/"/>
     <id>https://appworks-tips.com/2026/02/13/302a_update_on_26_1/</id>
     <link href="https://appworks-tips.com/2026/02/13/302a_update_on_26_1/"/>
@@ -862,22 +879,5 @@
     <summary>That's exactly where a garbage bin comes into the picture.</summary>
     <title>Throwing things away is already a hard choice; Imagine throwing away the wrong thing</title>
     <updated>2026-11-12T09:45:29.459Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Antal Bos</name>
-      <email>contact@appworks-tips.com</email>
-    </author>
-    <category term="Development" scheme="https://appworks-tips.com/categories/Development/"/>
-    <category term="ProcessAutomation" scheme="https://appworks-tips.com/tags/ProcessAutomation/"/>
-    <category term="OpenText" scheme="https://appworks-tips.com/tags/OpenText/"/>
-    <category term="CSS" scheme="https://appworks-tips.com/tags/CSS/"/>
-    <category term="Random" scheme="https://appworks-tips.com/tags/Random/"/>
-    <id>https://appworks-tips.com/2025/12/26/297_christmas_treatment/</id>
-    <link href="https://appworks-tips.com/2025/12/26/297_christmas_treatment/"/>
-    <published>2025-12-26T12:00:00.000Z</published>
-    <summary>...and a happy new year!</summary>
-    <title>Ho, Ho, Hoooooo; Merry Christmas</title>
-    <updated>2026-11-26T08:14:15.074Z</updated>
   </entry>
 </feed>
