@@ -12,7 +12,24 @@
   <rights>All rights reserved 2026, Antal Bos</rights>
   <subtitle>Installments, thoughts, tricks and ideas</subtitle>
   <title>OpenText™ Process Automation Tips</title>
-  <updated>2026-12-09T21:52:03.398Z</updated>
+  <updated>2026-12-17T07:28:05.327Z</updated>
+  <entry>
+    <author>
+      <name>Antal Bos</name>
+      <email>contact@appworks-tips.com</email>
+    </author>
+    <category term="Development" scheme="https://appworks-tips.com/categories/Development/"/>
+    <category term="ProcessAutomation" scheme="https://appworks-tips.com/tags/ProcessAutomation/"/>
+    <category term="OpenText" scheme="https://appworks-tips.com/tags/OpenText/"/>
+    <category term="Service" scheme="https://appworks-tips.com/tags/Service/"/>
+    <category term="LongText" scheme="https://appworks-tips.com/tags/LongText/"/>
+    <id>https://appworks-tips.com/2026/12/18/342_update_longtext_via_entity_update_service_call/</id>
+    <link href="https://appworks-tips.com/2026/12/18/342_update_longtext_via_entity_update_service_call/"/>
+    <published>2026-12-18T12:00:00.000Z</published>
+    <summary>This post gives the answer with a solid example.</summary>
+    <title>Greatness waits for you; the magic trick on updating HTML in a long-text field via a service call</title>
+    <updated>2026-12-17T07:28:05.327Z</updated>
+  </entry>
   <entry>
     <author>
       <name>Antal Bos</name>
@@ -54,9 +71,9 @@
     </author>
     <category term="Release" scheme="https://appworks-tips.com/categories/Release/"/>
     <category term="VM" scheme="https://appworks-tips.com/tags/VM/"/>
+    <category term="Installation" scheme="https://appworks-tips.com/tags/Installation/"/>
     <category term="ProcessAutomation" scheme="https://appworks-tips.com/tags/ProcessAutomation/"/>
     <category term="OpenText" scheme="https://appworks-tips.com/tags/OpenText/"/>
-    <category term="Installation" scheme="https://appworks-tips.com/tags/Installation/"/>
     <category term="Release" scheme="https://appworks-tips.com/tags/Release/"/>
     <id>https://appworks-tips.com/2026/11/27/339a_update_on_26_4/</id>
     <link href="https://appworks-tips.com/2026/11/27/339a_update_on_26_4/"/>
@@ -211,8 +228,8 @@
     <category term="Development" scheme="https://appworks-tips.com/categories/Development/"/>
     <category term="ProcessAutomation" scheme="https://appworks-tips.com/tags/ProcessAutomation/"/>
     <category term="OpenText" scheme="https://appworks-tips.com/tags/OpenText/"/>
-    <category term="Services" scheme="https://appworks-tips.com/tags/Services/"/>
     <category term="N8N" scheme="https://appworks-tips.com/tags/N8N/"/>
+    <category term="Services" scheme="https://appworks-tips.com/tags/Services/"/>
     <id>https://appworks-tips.com/2026/09/25/332_three_ways_to_call_opa_from_n8n/</id>
     <link href="https://appworks-tips.com/2026/09/25/332_three_ways_to_call_opa_from_n8n/"/>
     <published>2026-09-25T12:00:00.000Z</published>
@@ -228,8 +245,8 @@
     <category term="Development" scheme="https://appworks-tips.com/categories/Development/"/>
     <category term="ProcessAutomation" scheme="https://appworks-tips.com/tags/ProcessAutomation/"/>
     <category term="OpenText" scheme="https://appworks-tips.com/tags/OpenText/"/>
-    <category term="Services" scheme="https://appworks-tips.com/tags/Services/"/>
     <category term="N8N" scheme="https://appworks-tips.com/tags/N8N/"/>
+    <category term="Services" scheme="https://appworks-tips.com/tags/Services/"/>
     <id>https://appworks-tips.com/2026/09/18/331_play_with_n8n/</id>
     <link href="https://appworks-tips.com/2026/09/18/331_play_with_n8n/"/>
     <published>2026-09-18T12:00:00.000Z</published>
@@ -470,8 +487,8 @@
     <category term="ProcessAutomation" scheme="https://appworks-tips.com/tags/ProcessAutomation/"/>
     <category term="OpenText" scheme="https://appworks-tips.com/tags/OpenText/"/>
     <category term="SOAP" scheme="https://appworks-tips.com/tags/SOAP/"/>
-    <category term="WebService" scheme="https://appworks-tips.com/tags/WebService/"/>
     <category term="REST" scheme="https://appworks-tips.com/tags/REST/"/>
+    <category term="WebService" scheme="https://appworks-tips.com/tags/WebService/"/>
     <id>https://appworks-tips.com/2026/06/12/317_convert_platform_rest_call_into_soap_call/</id>
     <link href="https://appworks-tips.com/2026/06/12/317_convert_platform_rest_call_into_soap_call/"/>
     <published>2026-06-12T12:00:00.000Z</published>
@@ -504,9 +521,9 @@
     </author>
     <category term="Release" scheme="https://appworks-tips.com/categories/Release/"/>
     <category term="VM" scheme="https://appworks-tips.com/tags/VM/"/>
+    <category term="Installation" scheme="https://appworks-tips.com/tags/Installation/"/>
     <category term="ProcessAutomation" scheme="https://appworks-tips.com/tags/ProcessAutomation/"/>
     <category term="OpenText" scheme="https://appworks-tips.com/tags/OpenText/"/>
-    <category term="Installation" scheme="https://appworks-tips.com/tags/Installation/"/>
     <category term="Release" scheme="https://appworks-tips.com/tags/Release/"/>
     <id>https://appworks-tips.com/2026/05/29/315b_update_on_26_2/</id>
     <link href="https://appworks-tips.com/2026/05/29/315b_update_on_26_2/"/>
@@ -766,9 +783,9 @@
     </author>
     <category term="Release" scheme="https://appworks-tips.com/categories/Release/"/>
     <category term="VM" scheme="https://appworks-tips.com/tags/VM/"/>
+    <category term="Installation" scheme="https://appworks-tips.com/tags/Installation/"/>
     <category term="ProcessAutomation" scheme="https://appworks-tips.com/tags/ProcessAutomation/"/>
     <category term="OpenText" scheme="https://appworks-tips.com/tags/OpenText/"/>
-    <category term="Installation" scheme="https://appworks-tips.com/tags/Installation/"/>
     <category term="Release" scheme="https://appworks-tips.com/tags/Release/"/>
     <id>https://appworks-tips.com/2026/02/13/302a_update_on_26_1/</id>
     <link href="https://appworks-tips.com/2026/02/13/302a_update_on_26_1/"/>
@@ -863,21 +880,5 @@
     <summary>Finally, we found a valid use-case for using &quot;staging&quot; packages.</summary>
     <title>Update CAP package details after deployment is done</title>
     <updated>2026-04-07T18:46:43.543Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Antal Bos</name>
-      <email>contact@appworks-tips.com</email>
-    </author>
-    <category term="Development" scheme="https://appworks-tips.com/categories/Development/"/>
-    <category term="ProcessAutomation" scheme="https://appworks-tips.com/tags/ProcessAutomation/"/>
-    <category term="OpenText" scheme="https://appworks-tips.com/tags/OpenText/"/>
-    <category term="Garbage" scheme="https://appworks-tips.com/tags/Garbage/"/>
-    <id>https://appworks-tips.com/2026/01/02/298_implementing_a_garbage_bin/</id>
-    <link href="https://appworks-tips.com/2026/01/02/298_implementing_a_garbage_bin/"/>
-    <published>2026-01-02T12:00:00.000Z</published>
-    <summary>That's exactly where a garbage bin comes into the picture.</summary>
-    <title>Throwing things away is already a hard choice; Imagine throwing away the wrong thing</title>
-    <updated>2026-11-12T09:45:29.459Z</updated>
   </entry>
 </feed>
